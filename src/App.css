@@ -1,0 +1,40 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+}
+.search-bar {
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.book-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px #eee;
+}
+.book-card img {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+.loader {
+  font-size: 1.3rem;
+  color: #666;
+}
+.app-logo {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
